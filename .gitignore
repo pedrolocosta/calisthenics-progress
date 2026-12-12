@@ -1,0 +1,7 @@
+# Private training records and local exports
+*backup*.json
+training-logs*.json
+.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
