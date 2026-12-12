@@ -1,0 +1,15 @@
+{
+  "name": "Calisthenics Progress",
+  "short_name": "Calisthenics",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101c30",
+  "theme_color": "#101c30",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
